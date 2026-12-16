@@ -1,9 +1,7 @@
-
-
 <div align="center">
-<table>
+<table width="100%">
 <tr>
-<td valign="top">
+<td width="65%" valign="top">
 
 ```yaml
 name:     Qolby
@@ -16,7 +14,7 @@ interest:
 ```
 
 </td>
-<td align="center" valign="middle">
+<td width="35%" align="center" valign="middle">
 <img src="https://media1.tenor.com/m/28the5P-qGUAAAAC/elaina-evernight.gif" width="180" alt="elaina gif" />
 </td>
 </tr>
