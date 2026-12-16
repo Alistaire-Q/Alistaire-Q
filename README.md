@@ -79,7 +79,7 @@ about:
 
 <div align="center">
 
-*"Every project starts as an idea. Every improvement starts with curiosity."*
+*"Just make it exist first."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=fdfefe&height=120&section=footer" />
 
