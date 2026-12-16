@@ -31,48 +31,6 @@ about:
 
 ---
 
-##  Tech Stack
-
-<div align="center">
-
-<table>
-<thead>
-<tr>
-<th align="left" width="22%">Category</th>
-<th align="left">Stack</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td> <strong>Languages</strong></td>
-<td>Python</td>
-</tr>
-<tr>
-<td> <strong>Frontend</strong></td>
-<td>React · Vite · Tailwind CSS · Zustand · TypeScript</td>
-</tr>
-<tr>
-<td> <strong>Backend</strong></td>
-<td>FastAPI · Groq API · Supabase</td>
-</tr>
-<tr>
-<td> <strong>Mobile</strong></td>
-<td>Flutter</td>
-</tr>
-<tr>
-<td> <strong>Infra & Tools</strong></td>
-<td>Docker · Git · Figma · FFmpeg · OpenCV</td>
-</tr>
-</tbody>
-</table>
-
-</div>
-
-<div align="center">
-<br/>
-<img src="https://skillicons.dev/icons?i=py,react,vite,tailwind,ts,fastapi,supabase,flutter,docker,git,figma,opencv&perline=6" />
-</div>
-
 ---
 
 <br/>
