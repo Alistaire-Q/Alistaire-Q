@@ -13,7 +13,7 @@
 
 ```yaml
 name:     Qolby
-location: Indonesia
+location: Internet
 role:     Software Engineering Student
 about:
   - Building practical software with AI
