@@ -25,6 +25,6 @@ interest:
 
 *"Just make it exist first."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=fdfefe&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=fffafa&height=120&section=footer" />
 
 </div>
