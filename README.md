@@ -5,7 +5,7 @@
 
 ```yaml
 name:     Qolby
-location: Internet
+location: Indonesia
 role:     Software Engineering Student
 interest:
   - Artificial Intelligence
